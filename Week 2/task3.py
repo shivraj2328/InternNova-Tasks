@@ -1,6 +1,5 @@
 #Task 3: NumPy Mathematical & Statistical Operations 
 
-# Task 3: Numpy Mathematical & Statistical Operations
 import numpy as np
 arr1 = np.array([1,2,3])
 arr2 = np.array([10,20,30])
